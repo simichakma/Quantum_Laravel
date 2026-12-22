@@ -76,14 +76,29 @@
                         </ul>
                     </li>
                     
-                    <!-- Events Menu -->
-                    <li class="sub-menu-item" data-url="{{route('show.event')}}">
-                        <div class="menu-title {{ (Request::segment(1) == 'admin' && Request::segment(2) == 'events') ? 'active':''}}">
-                            <p>
-                                <i class="fa-solid fa-calendar-days"></i>
-                                Events
-                            </p>
-                        </div>
+                            <!-- Events Menu -->
+                            <li class="sub-menu-item" data-url="{{route('show.event')}}">
+                                <div class="menu-title {{ (Request::segment(1) == 'admin' && Request::segment(2) == 'events') ? 'active':''}}">
+                                    <p>
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        Events
+                                    </p>
+                                </div>
+                                <ul class="sub-menu {{ (Request::segment(1) == 'admin' && Request::segment(2) == 'events') ? 'show':'' }}">
+        
+            </ul>
+                    </li>
+
+                    <li class="sub-menu-item" data-url="{{route('show.attendanceSignature')}}">
+                                <div class="menu-title {{ (Request::segment(1) == 'admin' && Request::segment(2) == 'events') ? 'active':''}}">
+                                    <p>
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        Attendance From Signature
+                                    </p>
+                                </div>
+                                <ul class="sub-menu {{ (Request::segment(1) == 'admin' && Request::segment(2) == 'events') ? 'show':'' }}">
+        
+            </ul>
                     </li>
 
                     <!-- Branches Menu -->

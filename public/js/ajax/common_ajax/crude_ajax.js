@@ -101,8 +101,8 @@ function AddModalFunctionality(focusVariable, AddClickEvent){
         if (modal) {
             modal.style.display = 'block';
         }
-        
-        $('#AddForm')[0].reset();
+        reset();
+        $('#AddForm')[0].
         $('#previewImage').attr('src', "/images/male.png");
 
         $(focusVariable).focus();

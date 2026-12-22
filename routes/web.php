@@ -61,6 +61,8 @@ Route::prefix('/admin')->group(function () {
 
             ///////////// --------------- Users Routes ----------- ///////////////////
             Route::get('/user_info', 'ShowUsers')->name('show.users');
+
+            
         }); // End Users Controller
     }); // End User Route
 
@@ -79,9 +81,14 @@ Route::prefix('/admin')->group(function () {
 
         ///////////// --------------- Attendance routes ----------- ///////////////////
         Route::get('/attendance','ShowAttendance')->name('show.attendance');
-        
-        
-        
+
+                // Attendance From Signature page
+        Route::get('/attendance-signature', 'ShowAttendanceSignature')
+            ->name('show.attendanceSignature');
+
+        Route::post('/process-attendance-signature', 'ProcessAttendanceSignature')
+            ->name('process.attendanceSignature');
+
         ///////////// --------------- Event User routes ----------- ///////////////////
         Route::get('/event_users','ShowEventUser')->name('show.eventUsers');
     });
