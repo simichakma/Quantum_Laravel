@@ -1,22 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:A78BFA&height=200&section=header&text=Quantum%20Healing&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Attendance%20%E2%80%A2%20Events%20%E2%80%A2%20Teams%20Management%20System&descAlignY=58&descSize=17" alt="Quantum Healing" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-<p align="center">
-  A web-based management system for <b>Quantum Healing</b> centers to manage
-  <b>healing attendance, events, teams, branches and member communication</b> from one dashboard.
-</p>
-
----
-
 ## 📖 Overview
 
 **Quantum Healing** helps organizers run their healing programs smoothly. Instead of tracking attendance in notebooks and spreadsheets, admins can record sessions, organize events, manage teams across branches and keep members informed, all in one place.
